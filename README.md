@@ -2,7 +2,8 @@
 
 saw this bullshit thanks to my friends, whichever buttsore loser is impersonating me in atabooks get a grip on life #help <br>
 <img width="300" src="https://github.com/user-attachments/assets/63a439ed-5c78-40ac-a21a-ad6717f051b4">
-<img width="250" src="https://github.com/user-attachments/assets/f0d7e2c7-55df-4969-8c63-148a6f08ce1b" />
+<img width="250" src="https://github.com/user-attachments/assets/f0d7e2c7-55df-4969-8c63-148a6f08ce1b" /> <br>
+little heads up, everyone who knows me knows how severe my ocd and anxiety is to the point of getting physical even at slightest thing, so whoever did this shit can apply their message to themselves if theyre that interested in that
 
 <table align="center" >
   <tr>
